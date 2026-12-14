@@ -4,7 +4,7 @@ A modern Angular web application showcasing my work, projects, and photography. 
 
 ## 🚀 Live Demo
 
-Visit the live application at: [https://jrlyu.github.io/math-notes.io/](https://jrlyu.github.io/math-notes.io/)
+Visit the live application at: [https://jrlyu.github.io/workspace/](https://jrlyu.github.io/workspace/)
 
 ## 📋 Features
 
