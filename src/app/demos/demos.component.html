@@ -1,85 +1,17 @@
-<div class="demos-container">
-  <div class="demos-header">
-    <h1>Interactive Demos</h1>
-    <p>Explore my interactive development projects and experiments</p>
-  </div>
-
-  <div class="demos-grid">
-    <div class="demo-card" routerLink="/submit-icon">
-      <div class="demo-preview">
-        <mat-icon class="demo-icon">send</mat-icon>
-      </div>
-      <div class="demo-content">
-        <h3>Submit Icon Animation</h3>
-        <p>An interactive submit button with loading states, animations, colorful ribbon effects, and a surprise!</p>
-        <div class="demo-tags">
-          <span class="tag">Angular</span>
-          <span class="tag">Animation</span>
-          <span class="tag">CSS</span>
-        </div>
-        <button mat-raised-button color="primary" class="demo-button">
-          <mat-icon>play_arrow</mat-icon>
-          Try Demo
-        </button>
-      </div>
-    </div>
-
-    <!-- Notes Section -->
-    <div class="demo-card" (click)="openNotes()">
-      <div class="demo-preview">
-        <mat-icon class="demo-icon">school</mat-icon>
-      </div>
-      <div class="demo-content">
-        <h3>Academic Notes</h3>
-        <p>My comprehensive collection of mathematics and computer science notes from coursework and research.</p>
-        <div class="demo-tags">
-          <span class="tag">Mathematics</span>
-          <span class="tag">Notes</span>
-          <span class="tag">PDF</span>
-        </div>
-        <button mat-raised-button color="accent" class="demo-button">
-          <mat-icon>launch</mat-icon>
-          View Notes
-        </button>
-      </div>
-    </div>
-
-    <!-- Travel Ledger -->
-    <div class="demo-card" (click)="openTravelLedger()">
-      <div class="demo-preview">
-        <mat-icon class="demo-icon">account_balance</mat-icon>
-      </div>
-      <div class="demo-content">
-        <h3>Travel Ledger</h3>
-        <p>My first web App that allows collaboratively making travel plans and managing expenses during trips. Google Gemini helped me create this app. </p>
-        <div class="demo-tags">
-          <span class="tag">React</span>
-          <span class="tag">Web App</span>
-          <span class="tag">Gemini</span>
-        </div>
-        <button mat-raised-button color="accent" class="demo-button">
-          <mat-icon>launch</mat-icon>
-          View App
-        </button>
-      </div>
-    </div>
-
-    <!-- Placeholder for future demos -->
-    <div class="demo-card coming-soon">
-      <div class="demo-preview">
-        <mat-icon class="demo-icon">construction</mat-icon>
-      </div>
-      <div class="demo-content">
-        <h3>More Demos Coming Soon</h3>
-        <p>I'm working on more interactive demos to showcase different development techniques</p>
-        <div class="demo-tags">
-          <span class="tag">Coming Soon</span>
-        </div>
-        <button mat-raised-button disabled class="demo-button">
-          <mat-icon>schedule</mat-icon>
-          In Development
-        </button>
-      </div>
-    </div>
-  </div>
-</div>
+<p class="eyebrow">Workspace</p>
+<h1>Interactive demos</h1>
+<section>
+  <h2>Travel Ledger</h2>
+  <p>Plan a trip together and keep track of shared expenses. I built my first web app in React with help from Google Gemini.</p>
+  <a href="https://jrlyu.github.io/travel-ledger/" target="_blank" rel="noopener">Open Travel Ledger ↗</a>
+</section>
+<section>
+  <h2>Submit button</h2>
+  <p>A small experiment with Angular and CSS. Press the button and watch what happens after the confetti.</p>
+  <a routerLink="/submit-icon">Try the animation →</a>
+</section>
+<section>
+  <h2>Class notes</h2>
+  <p>My mathematics and computer science notes are on my main website.</p>
+  <a href="https://jrlyu.github.io/notes.html" target="_blank" rel="noopener">Browse notes ↗</a>
+</section>

@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { MatIconModule } from '@angular/material/icon';
 import { CommonModule } from '@angular/common';
 
 interface Photo {
@@ -13,7 +12,7 @@ interface Photo {
 @Component({
   selector: 'app-gallery',
   standalone: true,
-  imports: [MatIconModule, CommonModule],
+  imports: [CommonModule],
   templateUrl: './gallery.component.html',
   styleUrl: './gallery.component.css'
 })
@@ -23,25 +22,17 @@ export class GalleryComponent {
       src: 'assets/images/frontPic.jpg',
       alt: 'Yulong Snow Mountain',
       title: 'Yulong Snow Mountain',
-      description: 'A breathtaking view of Yulong Snow Mountain in Lijiang, China. This photo captures the majestic snow-capped peaks against the blue sky.',
+      description: 'Clouds gather around the peaks above Lijiang, China.',
       location: 'Lijiang, China'
     },
     {
       src: 'assets/images/anotherPic.jpg',
-      alt: 'Another beautiful landscape',
-      title: 'Another Beautiful Landscape',
-      description: 'Another stunning photograph from my travels, showcasing the beauty of nature.',
-      location: 'Unknown'
+      alt: 'A green mountain reflected in turquoise water',
+      title: 'Mountain reflections',
+      description: 'A line of trees separates the mountain from its reflection.',
+      location: ''
     }
   ];
 
   selectedPhoto: Photo | null = null;
-
-  openPhoto(photo: Photo) {
-    this.selectedPhoto = photo;
-  }
-
-  closePhoto() {
-    this.selectedPhoto = null;
-  }
 }

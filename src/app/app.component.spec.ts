@@ -1,29 +1,22 @@
 import { TestBed } from '@angular/core/testing';
+import { RouterModule } from '@angular/router';
 import { AppComponent } from './app.component';
 
 describe('AppComponent', () => {
-  beforeEach(async () => {
+  it('shows the workspace navigation and switches the color scheme', async () => {
     await TestBed.configureTestingModule({
-      imports: [AppComponent],
+      declarations: [AppComponent],
+      imports: [RouterModule.forRoot([])]
     }).compileComponents();
-  });
-
-  it('should create the app', () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app).toBeTruthy();
-  });
-
-  it(`should have the 'angular-app' title`, () => {
-    const fixture = TestBed.createComponent(AppComponent);
-    const app = fixture.componentInstance;
-    expect(app.title).toEqual('angular-app');
-  });
-
-  it('should render title', () => {
+    spyOn(Storage.prototype, 'getItem').and.returnValue('default');
+    const save = spyOn(Storage.prototype, 'setItem');
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
-    const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, angular-app');
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelector('nav')?.textContent).toContain('Workspace');
+    root.querySelector('button')!.click();
+    fixture.detectChanges();
+    expect(root.classList.contains('dark')).toBeTrue();
+    expect(save).toHaveBeenCalledWith('quarto-color-scheme', 'alternate');
   });
 });

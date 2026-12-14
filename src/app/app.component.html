@@ -1,43 +1,28 @@
-<!-- Modern Navigation Bar -->
-<nav class="navbar">
-  <div class="nav-container">
-    <div class="nav-logo">
-      <a href="https://jrlyu.github.io/" target="_blank" class="logo-link">
-        <mat-icon class="logo-icon">home</mat-icon>
-        <span class="logo-text">Jiuru's WorkSpace</span>
-      </a>
+<header>
+  <nav aria-label="Workspace navigation">
+    <a class="brand" href="https://jrlyu.github.io/">
+      <img src="monogram.png" alt="" height="51">Jiuru Lyu
+    </a>
+    <div class="pages">
+      <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page" [routerLinkActiveOptions]="{exact:true}">Workspace</a>
+      <a routerLink="/gallery" routerLinkActive="active" ariaCurrentWhenActive="page">Gallery</a>
+      <a routerLink="/demos" routerLinkActive="active" ariaCurrentWhenActive="page">Demos</a>
+      <a routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">About</a>
     </div>
-    <div class="nav-menu">
-      <a routerLink="/" 
-         class="nav-link" 
-         routerLinkActive="active"
-         [routerLinkActiveOptions]="{exact: true}">
-        <mat-icon>home</mat-icon>
-        <span>Home</span>
-      </a>
-      <a routerLink="/about" 
-         class="nav-link" 
-         routerLinkActive="active">
-        <mat-icon>person</mat-icon>
-        <span>About</span>
-      </a>
-      <a routerLink="/gallery" 
-         class="nav-link" 
-         routerLinkActive="active">
-        <mat-icon>photo_library</mat-icon>
-        <span>Gallery</span>
-      </a>
-      <a routerLink="/demos" 
-         class="nav-link" 
-         routerLinkActive="active">
-        <mat-icon>code</mat-icon>
-        <span>Demos</span>
-      </a>
-    </div>
+    <button (click)="toggleTheme()" [attr.aria-label]="dark ? 'Switch to light mode' : 'Switch to dark mode'">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <g *ngIf="dark"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        <path *ngIf="!dark" d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11ZM17 3v5m-2.5-2.5h5"/>
+      </svg>
+    </button>
+  </nav>
+</header>
+<main><router-outlet></router-outlet></main>
+<footer>
+  <span>© Jiuru Lyu · Built with <a href="https://angular.dev/">Angular</a></span>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/jiuru-lyu/">LinkedIn</a>
+    <a href="https://github.com/JrLyu">GitHub</a>
+    <a href="mailto:jiuru.lyu+webpage&#64;gmail.com">Email</a>
   </div>
-</nav>
-
-
-
-<!-- Angular will swap in HomeComponent or DemoPageComponent here -->
-<router-outlet></router-outlet>
+</footer>

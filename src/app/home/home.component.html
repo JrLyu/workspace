@@ -1,40 +1,28 @@
-<div class="home-container">
-  <div class="hero-section">
-    <div class="hero-content">
-      <h1 class="hero-title">Welcome to Jiuru's WorkSpace</h1>
-      <p class="hero-subtitle">Applied Mathematics & Statistics Student | Research Assistant | Developer</p>
-      <div class="hero-buttons">
-        <a href="https://jrlyu.github.io/" target="_blank" mat-raised-button color="primary">
-          <mat-icon>launch</mat-icon>
-          Visit My Main Website
-        </a>
-        <button mat-raised-button color="accent" routerLink="/gallery">
-          <mat-icon>photo_library</mat-icon>
-          My Gallery
-        </button>
-      </div>
+<div class="intro">
+  <div>
+    <p class="eyebrow">Jiuru Lyu</p>
+    <h1>Workspace</h1>
+    <p>I keep my <a href="https://jrlyu.github.io/notes.html">class notes</a> on my main website. This is where I share the things I make outside of mathematics.</p>
+    <p>Travel inspired two of these projects. I take photographs along the way, and I built Travel Ledger to plan trips and share expenses with friends.</p>
+    <div class="links">
+      <a routerLink="/about">About me</a>
+      <a href="https://jrlyu.github.io/">Main website ↗</a>
     </div>
   </div>
-
-  <div class="features-section">
-    <div class="feature-grid">
-      <div class="feature-card" routerLink="/about">
-        <mat-icon class="feature-icon">person</mat-icon>
-        <h3>About Me</h3>
-        <p>Learn about my background, education, and experience</p>
-      </div>
-      
-      <div class="feature-card" routerLink="/gallery">
-        <mat-icon class="feature-icon">photo_library</mat-icon>
-        <h3>Gallery</h3>
-        <p>View my photography and personal moments</p>
-      </div>
-      
-      <div class="feature-card" routerLink="/demos">
-        <mat-icon class="feature-icon">code</mat-icon>
-        <h3>Demos</h3>
-        <p>Interactive demos of my development work</p>
-      </div>
-    </div>
+  <a class="landscape" routerLink="/gallery" aria-label="Open the photography gallery">
+    <img src="assets/images/frontPic.jpg" alt="Clouds drifting across Yulong Snow Mountain">
+    <span>Yulong Snow Mountain · Lijiang, China</span>
+  </a>
+</div>
+<div class="pair ruled">
+  <div>
+    <h2>Photography</h2>
+    <p>Clouds over Yulong Snow Mountain and a mountain reflected in a lake.</p>
+    <a routerLink="/gallery">View gallery →</a>
+  </div>
+  <div>
+    <h2>Interactive demos</h2>
+    <p>Plan a trip and split expenses with Travel Ledger, or try a submit button with a surprise ending.</p>
+    <a routerLink="/demos">Explore demos →</a>
   </div>
 </div>

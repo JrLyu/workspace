@@ -1,13 +1,14 @@
 /* src/app/submit-icon/submit-icon.component.css */
 
-/* 1) Centering wrapper (cover full viewport) */
+/* 1) Centering wrapper */
 .submit-wrapper {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100vh;
-  width: 100vw;
+  min-height: 40vh;
+  width: 100%;
+  overflow: hidden;
   margin: 0;
 }
 
@@ -25,14 +26,14 @@
   opacity: 0.9;
 }
 
-.submit-btn.idle { background-color: #bbdefb; color: #0d47a1; }
-.submit-btn.loading { background-color: #4169e1; color: white; }
+.submit-btn.idle { background-color: var(--rule); color: var(--heading); }
+.submit-btn.loading { background-color: #376989; color: white; }
 .submit-btn.done {
-  background-color: #bbdefb;   /* Light Blue 100, same as idle */
-  color: #0d47a1;              /* dark text to keep contrast */
+  background-color: var(--rule);   /* Light Blue 100, same as idle */
+  color: var(--heading);              /* dark text to keep contrast */
 }
 .submit-btn:hover { opacity: 1; }
-.error-text { color: #f44336; font-weight: 500; }
+.error-text { color: var(--ink); font-weight: 500; }
 
 /* Icon sizing for submit button */
 .submit-btn .mat-icon {
